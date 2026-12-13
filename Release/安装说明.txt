@@ -1,11 +1,11 @@
-MOD 1.0.410  安装说明
+﻿MOD 1.0.411  安装说明
 Rhino 8 / .NET 7 / Windows x64
 
 安装与升级
 
 1. 保存已打开的模型并退出所有 Rhino 进程。安装器不会替你关闭 Rhino。
-2. 推荐运行 MODInstaller-1.0.410.exe，使外壳、核心和运行依赖一并更新。
-3. 如需手动安装，请完整解压 MOD-package-1.0.410.zip，保留全部 DLL、JSON、EmbeddedResource 和 runtimes 的相对路径。在 Rhino 8 的插件管理器中安装 MOD.rhp，或将 MOD.rhp 拖入 Rhino 窗口。
+2. 推荐运行 MODInstaller-1.0.411.exe，使外壳、核心和运行依赖一并更新。
+3. 如需手动安装，请完整解压 MOD-package-1.0.411.zip，保留全部 DLL、JSON、EmbeddedResource 和 runtimes 的相对路径。在 Rhino 8 的插件管理器中安装 MOD.rhp，或将 MOD.rhp 拖入 Rhino 窗口。
 4. 重启 Rhino 并运行 MOD_License 核对授权。若此前已加载调试版，请先彻底退出 Rhino 再安装。
 5. 打印型材加工图和组装图 PDF 需要可用的本机 CAD 及打印配置。请在加工前复核尺寸、孔位和图面可读性。
 

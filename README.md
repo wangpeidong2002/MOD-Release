@@ -4,14 +4,14 @@ MOD Rhino 插件的公开更新仓库。这里只分发安装文件、运行依�
 
 ## 下载与安装
 
-当前版本为 **MOD 1.0.410**，发布于 2026 年 12 月 13 日。
+当前版本为 **MOD 1.0.411**，发布于 2026 年 12 月 13 日。
 
-- [下载完整安装器](https://raw.githubusercontent.com/wangpeidong2002/MOD-Release/main/Release/MODInstaller-1.0.410.exe)
-- [下载完整安装包](https://raw.githubusercontent.com/wangpeidong2002/MOD-Release/main/Release/MOD-package-1.0.410.zip)
-- [版本说明](https://github.com/wangpeidong2002/MOD-Release/releases/tag/v1.0.410)
-- [对应源码和验证说明（需仓库访问权限）](https://github.com/wangpeidong2002/MOD/blob/e5a85e1500196b296028bfe808b8d71adb3e80ac/docs/RELEASE_1.0.410.md)
+- [下载完整安装器](https://raw.githubusercontent.com/wangpeidong2002/MOD-Release/main/Release/MODInstaller-1.0.411.exe)
+- [下载完整安装包](https://raw.githubusercontent.com/wangpeidong2002/MOD-Release/main/Release/MOD-package-1.0.411.zip)
+- [版本说明](https://github.com/wangpeidong2002/MOD-Release/releases/tag/v1.0.411)
+- [对应源码和验证说明（需仓库访问权限）](https://github.com/wangpeidong2002/MOD/blob/2809329a1f236902f3b3534b03a5bde21bcbde5b/docs/RELEASE_1.0.411.md)
 
-这一版改进了型材加工图的剖面复用、连续切除长度、孔位标注和图面排布。型材加工图按 DWG 和 PDF 分目录保存，组装图支持按批次汇总。
+修复型材加工图等距孔列在前后壁投影重合时中间孔残留的问题。按实际孔形及标注逐排核对，保留首末孔、孔距和独立定位。改进俯视图短边与相邻斜切面的尺寸核对。
 
 请先保存模型并关闭 Rhino，再运行完整安装器，确保外壳、核心与依赖一起更新。手动安装请完整解压 ZIP，并保留所有相对目录。详见[安装说明](Release/安装说明.txt)。
 
