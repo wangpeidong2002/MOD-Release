@@ -1,29 +1,18 @@
-MOD 1.0.100 Release（Rhino 8 / .NET 7）
+MOD 1.0.410  安装说明
+Rhino 8 / .NET 7 / Windows x64
 
-安装：
-推荐使用 MODInstaller-1.0.100.exe；请先保存模型并关闭 Rhino，安装器会同步外壳、核心和依赖。
-手动安装请完整解压 MOD-package-1.0.100.zip，再执行以下步骤：
-1. 保持本文件夹内所有 DLL、JSON、EmbeddedResource 和 runtimes 子目录的相对位置不变。
-2. 在 Rhino 8 的插件管理器中安装 MOD.rhp，或把 MOD.rhp 拖入 Rhino 窗口。
-3. 重启 Rhino 后运行 MOD_License，确认显示“已授权”。
-4. 如果 Rhino 已加载 Debug 版，请先保存工作并完全退出所有 Rhino 进程；运行中的同名插件无法热替换。
-5. MOD.rhp 与 MODCreo.dll 必须成套更新；1.0.3 及更高外壳只加载带有效发布签名、且版本不低于安全基线的核心。
+安装与升级
 
-在线授权：
-- 插件会通过固定的 raw.githubusercontent.com 地址匿名读取 GitHub 仓库 wangpeidong2002/MOD-Licenses。
-- 不使用 GitHub REST Contents API，避免匿名 API 每小时额度导致误报“访问频率限制”。
-- 首次受保护命令需要联网；本地不保存离线许可证。
-- 无网络、清单无效、机器未授权或授权过期时，受保护命令会安全拒绝执行。
+1. 保存已打开的模型并退出所有 Rhino 进程。安装器不会替你关闭 Rhino。
+2. 推荐运行 MODInstaller-1.0.410.exe，使外壳、核心和运行依赖一并更新。
+3. 如需手动安装，请完整解压 MOD-package-1.0.410.zip，保留全部 DLL、JSON、EmbeddedResource 和 runtimes 的相对路径。在 Rhino 8 的插件管理器中安装 MOD.rhp，或将 MOD.rhp 拖入 Rhino 窗口。
+4. 重启 Rhino 并运行 MOD_License 核对授权。若此前已加载调试版，请先彻底退出 Rhino 再安装。
+5. 打印型材加工图和组装图 PDF 需要可用的本机 CAD 及打印配置。请在加工前复核尺寸、孔位和图面可读性。
 
-网络更新：
-- 工程设置中的更新器只读取公开仓库 wangpeidong2002/MOD-Release 的固定 Raw 地址。
-- 更新源不可编辑，也没有私有仓库或备用下载地址。
-- 更新清单与核心均使用独立 RSA-3072/PSS/SHA-256 发布签名；下载后还会校验完整文件 SHA-256。
-- 清单请求强制绕过缓存；下载采用同目录暂存和原子替换，失败时恢复旧版本。
-- 完整更新使用 bundle-v2-latest.json 验证版本化 ZIP 与安装器的签名、大小和 SHA-256；旧版 latest.json 保留核心更新兼容。涉及依赖的升级请使用完整安装器。
+授权与网络更新
 
-发布说明：
-- MOD.rhp 和 MODCreo.dll 已执行发布混淆。
-- MODCreo.dll 的尾签绑定程序集版本；同一 Rhino 会话内不允许降级到已加载版本以下。
-- 本包不包含 RhinoCommon.dll、调试符号或混淆映射文件。
-- 不要单独移动 MOD.rhp；MODCreo.dll、MODTable.dll 和 runtimes 目录必须与其一起部署。
+- 受保护命令需通过固定地址在线校验授权。清单无效、机器未授权或授权过期时将拒绝执行。
+- 工程设置中的更新器读取 wangpeidong2002/MOD-Release 的固定 GitHub Raw 地址。
+- 完整更新通过 bundle-v2-latest.json 校验版本化 ZIP 和安装器的发布签名、文件大小及 SHA-256。旧版兼容清单仍保留。
+- MOD.rhp 与带发布签名的 MODCreo.dll 必须成套使用。请勿单独替换其中一个文件。
+- 运行依赖包括 MOD.Parametric.Core.dll、MODTable.dll、MODTableZw2026.dll 和 runtimes 目录内的原生库。请保留安装包的完整目录结构。
